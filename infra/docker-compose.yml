@@ -163,7 +163,7 @@ services:
       KC_BOOTSTRAP_ADMIN_USERNAME: admin
       KC_BOOTSTRAP_ADMIN_PASSWORD: admin
     ports:
-      - '8080:8080'
+      - '8180:8080'
 
 volumes:
   medplum-postgres-data: # pg16, retired 2026-10-19 -- kept as a rollback safety net, no longer mounted by any service
